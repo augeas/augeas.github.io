@@ -35,9 +35,9 @@ embed_url = "https://www.youtube.com/embed/HPNavwYEwDo"
 [[sections.items]]
 embed_url = "https://www.youtube.com/embed/8LaoaS3PIfM"
 [[sections.items]]
-embed_url = "https://www.youtube.com/embed/Z5ZvWunP46s"
+embed_url = "https://www.youtube.com/embed/iLLEJk4QWEk"
 [[sections.items]]
-embed_url = "https://www.youtube.com/embed/b03P4eaeUzE"
+embed_url = "https://www.youtube.com/embed/Z5ZvWunP46s"
 [[sections]]
 title = "Grand Theft Data"
 description = "Web scraping for fun and profit, or occasional retribution."
