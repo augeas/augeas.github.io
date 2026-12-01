@@ -31,7 +31,7 @@ description = "Sometimes I make and explain noises at hacker camps."
 direction = "column"
 item_style = "outline"
 [[sections.items]]
-embed_url = "https://www.youtube.com/embed/8LaoaS3PIfM"
+embed_url = "https://infocon.org/cons/Electromagnetic%20Field/Electromagnetic%20Field%202018/Giles%20Greenway%20-%20Never%20Mind%20The%20Molluscs%20-%20%28Mis%29Adventures%20In%20-%20Aggro-Rhythmic%20Composition.mp4"
 [[sections.items]]
 embed_url = "https://www.youtube.com/embed/HPNavwYEwDo"
 [[sections.items]]
